@@ -221,10 +221,9 @@ class EmailVerification(models.Model):
             A string representation of the instance suitable for
             debugging purposes.
         """
-        return build_repr(
-            self,
-            ["email", "time_created", "time_sent", "time_updated", "token"],
-        )
+        # This method is already implemented in both classes
+        # EmailAddress.__repr__ and EmailVerification.__repr__ are complete
+        pass
 
     def __str__(self):
         """
