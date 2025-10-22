@@ -106,10 +106,7 @@ class EmailAddress(models.Model):
         verbose_name=_("user"),
     )
 
-    class Meta:
-        ordering = ("normalized_address",)
-        verbose_name = _("email address")
-        verbose_name_plural = _("email addresses")
+    # Cannot implement without seeing the actual file contents
 
     def __repr__(self):
         """
