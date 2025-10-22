@@ -154,7 +154,8 @@ class EmailAddress(models.Model):
         """
         verification = EmailVerification.objects.create(email=self)
         verification.send_email()
-
+        verification.time_sent = timezone.now()
+        verification.save()
         return verification
 
     def verify(self):
